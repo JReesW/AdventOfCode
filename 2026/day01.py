@@ -1,7 +1,7 @@
 from collections import defaultdict
 
 
-with open("aoc1.txt", 'r') as file:
+with open("addenda/input01.txt", 'r') as file:
     lines = [line.strip() for line in file.readlines()]
 
 
